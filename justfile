@@ -1,8 +1,8 @@
 build:
-  go build -o bin/app main.go
+  go build -o bin/app cmd/main.go
 
 run:
-  go run main.go
+  go run ./cmd 
 
 test:
   go test ./...
